@@ -1,0 +1,7 @@
+IMPORTANT: Complete Python homework
+TODO: Revise file handling components
+NOTE: read(n) previews characters
+IMPORTANT: Sumbit assignment today
+SKIP: This line is not needed
+NOTE: readlines() stores lines in a list
+TODO: Practice loops with files

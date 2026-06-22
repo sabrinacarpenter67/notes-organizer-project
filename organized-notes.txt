@@ -1,0 +1,4 @@
+IMPORTANT: Complete Python homework
+TODO: Revise file handling components
+IMPORTANT: Sumbit assignment today
+TODO: Practice loops with files
